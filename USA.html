@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore the USA</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f4f4;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: url('https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=1600') center/cover;
+        height: 60vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        background: rgba(0,0,0,0.5);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 0;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #003366;
+    }
+
+    .tips {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .tips ul {
+        padding-left: 20px;
+    }
+
+    .attractions {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #003366;
+    }
+
+    footer {
+        background: #003366;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Explore the United States of America</h1>
+</header>
+
+<div class="container">
+
+    <section class="tips">
+        <h2>Travel Tips for Visitors</h2>
+        <ul>
+            <li>Carry a valid passport and any required travel documents.</li>
+            <li>Credit and debit cards are widely accepted throughout the USA.</li>
+            <li>Domestic flights are often the fastest way to travel long distances.</li>
+            <li>Check weather conditions before visiting national parks.</li>
+            <li>Tipping 15–20% is common in restaurants.</li>
+        </ul>
+    </section>
+
+    <h2>Top Tourist Attractions</h2>
+
+    <div class="attractions">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?w=800" alt="Statue of Liberty">
+            <div class="card-content">
+                <h3>Statue of Liberty</h3>
+                <p>
+                    One of America's most famous landmarks, located in New York Harbor.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Fly into New York City and take a ferry from Battery Park in Manhattan.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1474044159687-1ee9f3a51722?w=800" alt="Grand Canyon">
+            <div class="card-content">
+                <h3>Grand Canyon</h3>
+                <p>
+                    A breathtaking natural wonder carved by the Colorado River.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Fly to Phoenix or Las Vegas, then drive or join a tour to Grand Canyon National Park.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800" alt="Golden Gate Bridge">
+            <div class="card-content">
+                <h3>Golden Gate Bridge</h3>
+                <p>
+                    The iconic red suspension bridge connecting San Francisco and Marin County.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Fly into San Francisco International Airport and take public transport, taxi, or rental car.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 USA Travel Guide. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Italy</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f4f4;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1600') center/cover;
+        height: 60vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        background: rgba(0,0,0,0.5);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 0;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #006633;
+    }
+
+    .tips {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .tips ul {
+        padding-left: 20px;
+    }
+
+    .attractions {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #006633;
+    }
+
+    footer {
+        background: #006633;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Discover Italy</h1>
+</header>
+
+<div class="container">
+
+    <section class="tips">
+        <h2>Travel Tips for Visitors</h2>
+        <ul>
+            <li>Carry some cash, as smaller shops and cafés may not accept cards.</li>
+            <li>Validate train tickets before boarding regional trains.</li>
+            <li>Dress respectfully when visiting churches and religious sites.</li>
+            <li>Book major attractions in advance during peak tourist season.</li>
+            <li>Learn a few basic Italian phrases—it is appreciated by locals.</li>
+        </ul>
+    </section>
+
+    <h2>Top Tourist Attractions</h2>
+
+    <div class="attractions">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800" alt="Colosseum">
+            <div class="card-content">
+                <h3>Colosseum, Rome</h3>
+                <p>
+                    The ancient Roman amphitheater and one of Italy's most famous landmarks.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Fly into Rome Fiumicino Airport and take the metro to the Colosseo station.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800" alt="Venice">
+            <div class="card-content">
+                <h3>Venice Canals</h3>
+                <p>
+                    A unique city built on water, famous for its canals, gondolas, and architecture.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Fly into Venice Marco Polo Airport and take a water bus or water taxi into the city.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800" alt="Leaning Tower of Pisa">
+            <div class="card-content">
+                <h3>Leaning Tower of Pisa</h3>
+                <p>
+                    One of the world's most recognizable landmarks, famous for its tilt.
+                </p>
+                <p><strong>How to get there:</strong><br>
+                Travel by train to Pisa Centrale Station, then take a short bus ride or walk.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Italy Travel Guide. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
